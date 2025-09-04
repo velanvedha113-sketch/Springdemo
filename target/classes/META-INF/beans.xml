@@ -9,4 +9,34 @@
           <property name="email" value="velan@gmail.com"/>
           <property name="contact" value="887019"/>
       </bean>
+      <bean id="student2" class="Springdemo.dto.Student" primary="true">
+          <property name="studentid" value="2"/>
+          <property name="name" value="amudhan"/>
+          <property name="email" value="amudhan@gmail.com"/>
+          <property name="contact" value="637368"/>
+      </bean>
+      <bean id="car1" class="Springdemo.dto.Car" primary="true">
+         <property name="regNumber" value="3936"/>
+         <property name="color" value="black"/>
+         <property name="brand" value="bmw"/>
+         <property name="price" value="5000000"/>
+      </bean>
+      <bean id="car2" class="Springdemo.dto.Car">
+         <property name="regNumber" value="4849"/>
+         <property name="color" value="blue"/>
+         <property name="brand" value="audi"/>
+         <property name="price" value="4000000"/>
+      </bean>
+      <bean id="bike1" class="Springdemo.dto.Bike">
+         <property name="bikeNo" value="0001"/>
+         <property name="company" value="honda"/>
+         <property name="color" value="yellow"/>
+         <property name="price" value="200000"/>
+      </bean>
+      <bean id="bike2" class="Springdemo.dto.Bike" primary="true">
+         <property name="bikeNo" value="0020"/>
+         <property name="company" value="hero"/>
+         <property name="color" value="red"/>
+         <property name="price" value="300000"/>
+      </bean>
 </beans>
